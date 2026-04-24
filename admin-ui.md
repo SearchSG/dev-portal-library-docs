@@ -2542,7 +2542,7 @@ serverless
 https://github.com/serverless/serverless
 
 ### License
-https://serverless-aws-marketplace-assets.s3.amazonaws.com/serverless-customer-agreement.pdf
+https://github.com/serverless/serverless/blob/v3.40.0/LICENSE.txt
 
 
 -------------------------------------------------------------------------------
